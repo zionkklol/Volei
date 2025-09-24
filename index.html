@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🏐 Mundo do Vôlei</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏐 Mundo do Vôlei</h1>
+    <p>Paixão, estratégia e muita adrenalina nas quadras!</p>
+    <button onclick="alternarTema()">🌙 Alternar Tema</button>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>O que é o vôlei?</h2>
+      <p>O voleibol é um esporte coletivo cheio de energia, jogado por duas equipes com seis jogadores cada, separados por uma rede.</p>
+      <img class="imagem-banner" src="https://i.imgur.com/N0Y7gX4.jpg" alt="Quadra de vôlei indoor">
+    </section>
+
+    <section class="galeria">
+      <h2>Imagens do Jogo</h2>
+      <div class="imagens">
+        <img src="https://i.imgur.com/j7H60KY.jpg" alt="Jogadores em quadra">
+        <img src="https://i.imgur.com/YXz5e5k.jpg" alt="Bloqueio no vôlei">
+        <img src="https://i.imgur.com/4Fp9YFZ.jpg" alt="Equipe comemorando">
+      </div>
+    </section>
+
+    <section class="curiosidades">
+      <h2>Curiosidades do Vôlei</h2>
+      <ul id="lista-curiosidades"></ul>
+      <button onclick="mostrarCuriosidades()">Ver Curiosidades</button>
+    </section>
+
+    <section class="quiz">
+      <h2>🏐 Quiz de Vôlei</h2>
+      <p id="pergunta"></p>
+      <div id="opcoes"></div>
+      <p id="resultado"></p>
+      <button onclick="proximaPergunta()">Próxima</button>
+    </section>
+
+    <section class="posicoes">
+      <h2>Posições dos Jogadores</h2>
+      <div class="grade">
+        <div class="posicao">Levantador</div>
+        <div class="posicao">Ponteiro</div>
+        <div class="posicao">Oposto</div>
+        <div class="posicao">Líbero</div>
+        <div class="posicao">Central</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mundo do Vôlei. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
